@@ -126,7 +126,7 @@ function renderPage(animateName = false, expanded = new Set<string>()): void {
       </section>
       <section class="work-section shell section" id="trabalhos" aria-labelledby="work-title">
         <div class="section-heading"><p class="section-index">${t.workIndex}</p><h2 id="work-title">${t.workTitle} <em>${t.workTitleEmphasis}</em></h2><p>${t.workIntro}</p></div>
-        <div class="work-toolbar"><div class="filter-group" role="group" aria-label="${t.filterLabel}"><button type="button" class="filter" data-filter="todos">${t.filterAll}</button><button type="button" class="filter" data-filter="backend">${t.filterBackend}</button><button type="button" class="filter" data-filter="dados">${t.filterData}</button><button type="button" class="filter" data-filter="ferramentas">${t.filterTools}</button></div><span class="work-count" id="work-count"></span></div>
+        <div class="work-toolbar"><div class="filter-group" role="group" aria-label="${t.filterLabel}"><button type="button" class="filter" data-filter="todos">${t.filterAll}</button><button type="button" class="filter" data-filter="backend">${t.filterBackend}</button><button type="button" class="filter" data-filter="dados">${t.filterData}</button></div><span class="work-count" id="work-count"></span></div>
         <div class="work-list" id="work-list" aria-live="polite"></div>
         <div class="work-outro"><span>${t.workOutro}</span><a class="underlined-link" href="https://github.com/Phenriqx?tab=repositories" target="_blank" rel="noopener noreferrer">${t.workAllRepositories} <span aria-hidden="true">↗</span></a></div>
       </section>

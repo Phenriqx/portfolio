@@ -1,5 +1,5 @@
 export type Language = 'pt' | 'en';
-export type Category = 'backend' | 'dados' | 'ferramentas';
+export type Category = 'backend' | 'dados';
 export type Filter = Category | 'todos';
 
 export type Project = {
@@ -14,12 +14,11 @@ export type Project = {
 };
 
 const projectLinks = {
+  unscaffold: 'https://github.com/Phenriqx/UnscaffoldAI',
+  gpt: 'https://github.com/Phenriqx/gpt-from-scratch',
   agrobit: 'https://github.com/Phenriqx/agrobit',
   payments: 'https://github.com/Phenriqx/picpay-desafio-backend',
   fairness: 'https://github.com/Phenriqx/algorithmic-fairness-enem',
-  corestat: 'https://github.com/Phenriqx/corestat',
-  homicide: 'https://github.com/Phenriqx/global-homicide-rate-predictor',
-  ghx: 'https://github.com/Phenriqx/ghx',
 };
 
 const pt = {
@@ -55,7 +54,6 @@ const pt = {
   filterAll: 'Todos',
   filterBackend: 'Backend',
   filterData: 'Dados & IA',
-  filterTools: 'Ferramentas',
   workSingular: 'trabalho',
   workPlural: 'trabalhos',
   workDetails: 'Contexto e decisões',
@@ -100,12 +98,11 @@ const pt = {
   copyFailed: 'Não foi possível copiar. Use o link de e-mail acima.',
   backToTop: 'Voltar ao início',
   projects: [
-    { number: '01', category: ['backend', 'dados'], context: 'NASA Space Apps Challenge · Backend + Dados/IA', title: 'Agrobit', description: 'Planejamento de culturas com dados climáticos da NASA e zoneamento agrícola da Embrapa.', detail: 'Desenvolvi o backend em FastAPI para reunir clima, localização e janelas de plantio em uma consulta. A aplicação indica fontes e pendências; com Gemini configurado, também resume o contexto e sugere ações.', tags: ['Python', 'FastAPI', 'NASA POWER', 'Gemini'], href: projectLinks.agrobit },
-    { number: '02', category: 'backend', context: 'Aplicação backend', title: 'Plataforma de pagamentos', description: 'Transferências entre carteiras com regras de negócio, autorização externa e persistência.', detail: 'API em Java e Spring Boot organizada como monólito modular. O repositório documenta validação de saldo, transações e testes de unidade, integração e fronteiras entre módulos.', tags: ['Java', 'Spring Boot', 'Spring Modulith'], href: projectLinks.payments },
-    { number: '03', category: 'dados', context: 'Iniciação científica · UFOP', title: 'Equidade algorítmica no ENEM', description: 'Investigação de diferenças de desempenho e critérios de equidade em modelos aplicados a dados educacionais.', detail: 'A pesquisa reúne análises estatísticas por grupo e métricas de fairness. Discute os trade-offs entre desempenho preditivo e critérios de equidade, sem reduzir o resultado a um único número.', tags: ['Python', 'Fairlearn', 'Estatística'], href: projectLinks.fairness },
-    { number: '04', category: 'ferramentas', context: 'Aplicação desktop', title: 'CoreStat', description: 'Monitoramento de processos, CPU e memória com Go, Svelte e Wails.', detail: 'Aplicação que aproxima coleta de dados do sistema e interface web. Algumas leituras de frequência e temperatura dependem de recursos do Linux.', tags: ['Go', 'Svelte', 'Wails'], href: projectLinks.corestat },
-    { number: '05', category: 'dados', context: 'Experimento em dados', title: 'Taxas de homicídio', description: 'Previsão com separação temporal dos dados e avaliação por múltiplas métricas.', detail: 'O projeto inclui divisão temporal e avaliação com MAE, RMSE e R². A documentação dos dados e dos resultados ainda está em evolução.', tags: ['Python', 'Scikit-learn', 'Séries temporais'], href: projectLinks.homicide },
-    { number: '06', category: 'ferramentas', context: 'Ferramenta de linha de comando', title: 'ghx', description: 'CLI em Go para operações de repositórios e pull requests no GitHub.', detail: 'Usa Cobra e Resty para organizar comandos e integração com a API do GitHub. O README apresenta instalação e operações disponíveis.', tags: ['Go', 'Cobra', 'GitHub API'], href: projectLinks.ghx },
+    { number: '01', category: ['backend', 'dados'], context: 'Produto educacional · IA aplicada', title: 'UnscaffoldAI', description: 'Diagnóstico de lacunas de aprendizagem, prática guiada e desafios independentes.', detail: 'A prática oferece ajuda. Em um desafio separado, o estudante resolve uma nova questão sem dicas. Implementei a avaliação desses desafios para medir o que o estudante consegue resolver por conta própria.', tags: ['TypeScript', 'Next.js', 'Supabase'], href: projectLinks.unscaffold },
+    { number: '02', category: 'dados', context: 'Estudo de modelos de linguagem', title: 'GPT from Scratch', description: 'Implementação em PyTorch de um modelo de linguagem por caractere, do bigrama ao Transformer causal.', detail: 'Segui o tutorial de Andrej Karpathy e documentei como a atenção causal usa os caracteres anteriores para prever o próximo. O repositório inclui código para treinar, avaliar e gerar texto.', tags: ['Python', 'PyTorch', 'Transformer'], href: projectLinks.gpt },
+    { number: '03', category: ['backend', 'dados'], context: 'NASA Space Apps Challenge · Backend + Dados/IA', title: 'Agrobit', description: 'Planejamento de culturas com dados climáticos da NASA e zoneamento agrícola da Embrapa.', detail: 'Desenvolvi o backend em FastAPI para reunir clima, localização e janelas de plantio em uma consulta. A aplicação indica fontes e pendências; com Gemini configurado, também resume o contexto e sugere ações.', tags: ['Python', 'FastAPI', 'NASA POWER', 'Gemini'], href: projectLinks.agrobit },
+    { number: '04', category: 'dados', context: 'Iniciação científica · UFOP', title: 'Equidade algorítmica no ENEM', description: 'Investigação de diferenças de desempenho e critérios de equidade em modelos aplicados a dados educacionais.', detail: 'A pesquisa reúne análises estatísticas por grupo e métricas de fairness. Discute os trade-offs entre desempenho preditivo e critérios de equidade, sem reduzir o resultado a um único número.', tags: ['Python', 'Fairlearn', 'Estatística'], href: projectLinks.fairness },
+    { number: '05', category: 'backend', context: 'Aplicação backend', title: 'Plataforma de pagamentos', description: 'Transferências entre carteiras com regras de negócio, autorização externa e persistência.', detail: 'API em Java e Spring Boot organizada como monólito modular. O repositório documenta validação de saldo, transações e testes de unidade, integração e fronteiras entre módulos.', tags: ['Java', 'Spring Boot', 'Spring Modulith'], href: projectLinks.payments },
   ] as Project[],
 };
 
@@ -142,7 +139,6 @@ const en: typeof pt = {
   filterAll: 'All',
   filterBackend: 'Backend',
   filterData: 'Data & AI',
-  filterTools: 'Tools',
   workSingular: 'project',
   workPlural: 'projects',
   workDetails: 'Context and decisions',
@@ -187,12 +183,11 @@ const en: typeof pt = {
   copyFailed: 'Could not copy. Please use the email link above.',
   backToTop: 'Back to top',
   projects: [
-    { number: '01', category: ['backend', 'dados'], context: 'NASA Space Apps Challenge · Backend + Data/AI', title: 'Agrobit', description: 'Crop planning using NASA climate data and agricultural zoning data from Embrapa.', detail: 'I developed the FastAPI backend to bring climate, location and planting windows into one query. The application flags its sources and missing information; when Gemini is configured, it also summarizes the context and suggests actions.', tags: ['Python', 'FastAPI', 'NASA POWER', 'Gemini'], href: projectLinks.agrobit },
-    { number: '02', category: 'backend', context: 'Backend application', title: 'Payments platform', description: 'Wallet transfers with business rules, external authorization and data persistence.', detail: 'A Java and Spring Boot API organized as a modular monolith. The repository documents balance checks, transactions, and unit, integration and module boundary tests.', tags: ['Java', 'Spring Boot', 'Spring Modulith'], href: projectLinks.payments },
-    { number: '03', category: 'dados', context: 'Undergraduate research · UFOP', title: 'Algorithmic fairness in Brazil’s ENEM exam', description: 'Research into performance differences and fairness criteria in models using education data.', detail: 'The research combines statistical analyses across groups with fairness metrics. It discusses trade-offs between predictive performance and fairness criteria instead of reducing the results to a single number.', tags: ['Python', 'Fairlearn', 'Statistics'], href: projectLinks.fairness },
-    { number: '04', category: 'ferramentas', context: 'Desktop application', title: 'CoreStat', description: 'Process, CPU and memory monitoring with Go, Svelte and Wails.', detail: 'An application connecting system data collection to a web interface. Some frequency and temperature readings depend on Linux capabilities.', tags: ['Go', 'Svelte', 'Wails'], href: projectLinks.corestat },
-    { number: '05', category: 'dados', context: 'Data experiment', title: 'Homicide rates', description: 'Forecasting with a time-based data split and evaluation using multiple metrics.', detail: 'The project uses a time-based split and evaluates results with MAE, RMSE and R². Documentation of the data and results is still evolving.', tags: ['Python', 'Scikit-learn', 'Time series'], href: projectLinks.homicide },
-    { number: '06', category: 'ferramentas', context: 'Command-line tool', title: 'ghx', description: 'A Go CLI for managing GitHub repositories and pull requests.', detail: 'Built with Cobra and Resty to organize commands and GitHub API integration. The README covers installation and available operations.', tags: ['Go', 'Cobra', 'GitHub API'], href: projectLinks.ghx },
+    { number: '01', category: ['backend', 'dados'], context: 'Educational product · Applied AI', title: 'UnscaffoldAI', description: 'Learning gap assessment, guided practice, and independent challenges.', detail: 'Students get help during practice, then solve a new problem without hints in a separate challenge. I implemented challenge grading to assess what students can solve on their own.', tags: ['TypeScript', 'Next.js', 'Supabase'], href: projectLinks.unscaffold },
+    { number: '02', category: 'dados', context: 'Language model study', title: 'GPT from Scratch', description: 'A character-level language model in PyTorch, from a bigram baseline to a causal Transformer.', detail: 'I followed Andrej Karpathy’s tutorial and documented how causal attention uses earlier characters to predict the next one. The repository includes code to train, evaluate, and generate text.', tags: ['Python', 'PyTorch', 'Transformer'], href: projectLinks.gpt },
+    { number: '03', category: ['backend', 'dados'], context: 'NASA Space Apps Challenge · Backend + Data/AI', title: 'Agrobit', description: 'Crop planning using NASA climate data and agricultural zoning data from Embrapa.', detail: 'I developed the FastAPI backend to bring climate, location and planting windows into one query. The application flags its sources and missing information; when Gemini is configured, it also summarizes the context and suggests actions.', tags: ['Python', 'FastAPI', 'NASA POWER', 'Gemini'], href: projectLinks.agrobit },
+    { number: '04', category: 'dados', context: 'Undergraduate research · UFOP', title: 'Algorithmic fairness in Brazil’s ENEM exam', description: 'Research into performance differences and fairness criteria in models using education data.', detail: 'The research combines statistical analyses across groups with fairness metrics. It discusses trade-offs between predictive performance and fairness criteria instead of reducing the results to a single number.', tags: ['Python', 'Fairlearn', 'Statistics'], href: projectLinks.fairness },
+    { number: '05', category: 'backend', context: 'Backend application', title: 'Payments platform', description: 'Wallet transfers with business rules, external authorization and data persistence.', detail: 'A Java and Spring Boot API organized as a modular monolith. The repository documents balance checks, transactions, and unit, integration and module boundary tests.', tags: ['Java', 'Spring Boot', 'Spring Modulith'], href: projectLinks.payments },
   ],
 };
 
